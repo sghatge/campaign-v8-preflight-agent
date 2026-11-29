@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="campaign-v8-preflight-agent bespoke project visual">
+<img src="assets/linkedin/02-campaign-preflight.svg" width="720" alt="campaign-v8-preflight-agent bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · CAMPAIGN V8 PREFLIGHT AGENT**
 
